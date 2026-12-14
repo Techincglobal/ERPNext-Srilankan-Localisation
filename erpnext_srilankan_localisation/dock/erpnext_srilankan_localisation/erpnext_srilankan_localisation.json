@@ -1,0 +1,23 @@
+{
+ "app": "erpnext_srilankan_localisation",
+ "creation": "2026-12-03 12:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Dock",
+ "idx": 0,
+ "items": [
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "tax-receipt-soft",
+   "link_to": "Sri Lanka Localisation",
+   "link_type": "Sidebar",
+   "title": "Sri Lanka Localisation"
+  }
+ ],
+ "modified": "2026-12-03 12:00:00.000000",
+ "modified_by": "Administrator",
+ "name": "erpnext_srilankan_localisation",
+ "owner": "Administrator",
+ "standard": 1,
+ "user": ""
+}

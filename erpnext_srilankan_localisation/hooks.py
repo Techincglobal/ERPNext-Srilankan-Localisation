@@ -33,6 +33,11 @@ add_to_apps_screen = [
 	}
 ]
 
+# The dock, the rail down the left of the desk, is a document rather than a hook. Author it in
+# Manage Dock on a developer-mode site and press Export to App, and it is written to
+# `erpnext_srilankan_localisation/dock/erpnext_srilankan_localisation/erpnext_srilankan_localisation.json`
+# for git to carry.
+
 # Includes in <head>
 # ------------------
 
@@ -63,7 +68,8 @@ app_include_js = "/assets/erpnext_srilankan_localisation/js/naming_series_help.j
 # Svg Icons
 # ------------------
 # include app icons in desk
-# app_include_icons = "erpnext_srilankan_localisation/public/icons.svg"
+# soft icon used by the dock and sidebar header
+app_include_icons = ["/assets/erpnext_srilankan_localisation/icons/module-icons.svg"]
 
 # Home Pages
 # ----------

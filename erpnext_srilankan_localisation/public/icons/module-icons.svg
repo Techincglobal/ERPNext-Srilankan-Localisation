@@ -1,0 +1,9 @@
+<!-- Module icons for the desk dock and sidebar header, in the style of the ERPNext soft sprite. -->
+
+<svg id="erpnext-srilankan-localisation-module-icons" xmlns="http://www.w3.org/2000/svg" style="display: none;">
+	<symbol id="icon-tax-receipt-soft" viewBox="0 0 24 24" class="soft-icon">
+		<path d="M5 4.5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v17l-2.33-1.5-2.34 1.5-2.33-1.5-2.33 1.5L7.33 20 5 21.5Z" class="soft-body"/>
+		<rect x="8" y="5.5" width="8" height="3" rx="1" class="soft-accent"/>
+		<path d="M9 17l6-6M9.5 11.5h.01M14.5 16.5h.01"/>
+	</symbol>
+</svg>
